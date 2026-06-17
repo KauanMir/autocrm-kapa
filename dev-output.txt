@@ -1,0 +1,383 @@
+
+> autocrm@0.1.0 dev
+> next dev --turbopack
+
+ ⚠ Port 3000 is in use, using available port 3002 instead.
+   ▲ Next.js 15.3.3 (Turbopack)
+   - Local:        http://localhost:3002
+   - Network:      http://192.168.1.23:3002
+   - Environments: .env.local
+
+ ✓ Starting...
+ ✓ Compiled middleware in 235ms
+ ✓ Ready in 1232ms
+ ○ Compiling / ...
+ ✓ Compiled / in 2.4s
+ GET / 307 in 2867ms
+ ○ Compiling /dashboard ...
+ ✓ Compiled /dashboard in 2.7s
+[DASHBOARD] role= super_admin
+[DASHBOARD] userId= 8e23d41d-acaa-48e2-b6e3-a8dbe9a9da68
+[DASHBOARD] companyId= null
+[DASHBOARD] user?.app_metadata= {"company_id":null,"is_active":true,"provider":"email","providers":["email"],"role":"super_admin"}
+[DASHBOARD] → chamando getSuperAdminDashboardData
+[DASHBOARD] getSuperAdminDashboardData OK
+Only plain objects can be passed to Client Components from Server Components. Classes or other objects with methods are not supported.
+  <... title=... value={1} icon={{$$typeof: ..., render: ...}} href=... color=... subtitle=...>
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Only plain objects can be passed to Client Components from Server Components. Classes or other objects with methods are not supported.
+  <... title=... value={5} icon={{$$typeof: ..., render: ...}} href=... color=... subtitle=...>
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Only plain objects can be passed to Client Components from Server Components. Classes or other objects with methods are not supported.
+  <... title=... value={3} icon={{$$typeof: ..., render: ...}} href=... color=... subtitle=...>
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Only plain objects can be passed to Client Components from Server Components. Classes or other objects with methods are not supported.
+  <... title=... value={1} icon={{$$typeof: ..., render: ...}} href=... color=... subtitle=...>
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ ⨯ Error: Functions cannot be passed directly to Client Components unless you explicitly expose it by marking it with "use server". Or maybe you meant to call this function rather than return it.
+  {$$typeof: ..., render: function Building2}
+                          ^^^^^^^^^^^^^^^^^^
+    at stringify (<anonymous>) {
+  digest: '2151290917'
+}
+ ⨯ Error: Functions cannot be passed directly to Client Components unless you explicitly expose it by marking it with "use server". Or maybe you meant to call this function rather than return it.
+  {$$typeof: ..., render: function Users}
+                          ^^^^^^^^^^^^^^
+    at stringify (<anonymous>) {
+  digest: '1262544101'
+}
+ ⨯ Error: Functions cannot be passed directly to Client Components unless you explicitly expose it by marking it with "use server". Or maybe you meant to call this function rather than return it.
+  {$$typeof: ..., render: function UserCheck}
+                          ^^^^^^^^^^^^^^^^^^
+    at stringify (<anonymous>) {
+  digest: '1426887045'
+}
+ ⨯ Error: Functions cannot be passed directly to Client Components unless you explicitly expose it by marking it with "use server". Or maybe you meant to call this function rather than return it.
+  {$$typeof: ..., render: function LayoutDashboard}
+                          ^^^^^^^^^^^^^^^^^^^^^^^^
+    at stringify (<anonymous>) {
+  digest: '3823078245'
+}
+ GET / 307 in 127ms
+[DASHBOARD] role= super_admin
+[DASHBOARD] userId= 8e23d41d-acaa-48e2-b6e3-a8dbe9a9da68
+[DASHBOARD] companyId= null
+[DASHBOARD] user?.app_metadata= {"company_id":null,"is_active":true,"provider":"email","providers":["email"],"role":"super_admin"}
+[DASHBOARD] → chamando getSuperAdminDashboardData
+[DASHBOARD] getSuperAdminDashboardData OK
+Only plain objects can be passed to Client Components from Server Components. Classes or other objects with methods are not supported.
+  <... title=... value={1} icon={{$$typeof: ..., render: ...}} href=... color=... subtitle=...>
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Only plain objects can be passed to Client Components from Server Components. Classes or other objects with methods are not supported.
+  <... title=... value={5} icon={{$$typeof: ..., render: ...}} href=... color=... subtitle=...>
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Only plain objects can be passed to Client Components from Server Components. Classes or other objects with methods are not supported.
+  <... title=... value={3} icon={{$$typeof: ..., render: ...}} href=... color=... subtitle=...>
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Only plain objects can be passed to Client Components from Server Components. Classes or other objects with methods are not supported.
+  <... title=... value={1} icon={{$$typeof: ..., render: ...}} href=... color=... subtitle=...>
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ ⨯ Error: Functions cannot be passed directly to Client Components unless you explicitly expose it by marking it with "use server". Or maybe you meant to call this function rather than return it.
+  {$$typeof: ..., render: function Building2}
+                          ^^^^^^^^^^^^^^^^^^
+    at stringify (<anonymous>) {
+  digest: '2151290917'
+}
+ ⨯ Error: Functions cannot be passed directly to Client Components unless you explicitly expose it by marking it with "use server". Or maybe you meant to call this function rather than return it.
+  {$$typeof: ..., render: function Users}
+                          ^^^^^^^^^^^^^^
+    at stringify (<anonymous>) {
+  digest: '1262544101'
+}
+ ⨯ Error: Functions cannot be passed directly to Client Components unless you explicitly expose it by marking it with "use server". Or maybe you meant to call this function rather than return it.
+  {$$typeof: ..., render: function UserCheck}
+                          ^^^^^^^^^^^^^^^^^^
+    at stringify (<anonymous>) {
+  digest: '1426887045'
+}
+ ⨯ Error: Functions cannot be passed directly to Client Components unless you explicitly expose it by marking it with "use server". Or maybe you meant to call this function rather than return it.
+  {$$typeof: ..., render: function LayoutDashboard}
+                          ^^^^^^^^^^^^^^^^^^^^^^^^
+    at stringify (<anonymous>) {
+  digest: '3823078245'
+}
+ GET /dashboard 200 in 1425ms
+[DASHBOARD] role= super_admin
+[DASHBOARD] userId= 8e23d41d-acaa-48e2-b6e3-a8dbe9a9da68
+[DASHBOARD] companyId= null
+[DASHBOARD] user?.app_metadata= {"company_id":null,"is_active":true,"provider":"email","providers":["email"],"role":"super_admin"}
+[DASHBOARD] → chamando getSuperAdminDashboardData
+[DASHBOARD] getSuperAdminDashboardData OK
+Only plain objects can be passed to Client Components from Server Components. Classes or other objects with methods are not supported.
+  <... title=... value={1} icon={{$$typeof: ..., render: ...}} href=... color=... subtitle=...>
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Only plain objects can be passed to Client Components from Server Components. Classes or other objects with methods are not supported.
+  <... title=... value={5} icon={{$$typeof: ..., render: ...}} href=... color=... subtitle=...>
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Only plain objects can be passed to Client Components from Server Components. Classes or other objects with methods are not supported.
+  <... title=... value={3} icon={{$$typeof: ..., render: ...}} href=... color=... subtitle=...>
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Only plain objects can be passed to Client Components from Server Components. Classes or other objects with methods are not supported.
+  <... title=... value={1} icon={{$$typeof: ..., render: ...}} href=... color=... subtitle=...>
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ ⨯ Error: Functions cannot be passed directly to Client Components unless you explicitly expose it by marking it with "use server". Or maybe you meant to call this function rather than return it.
+  {$$typeof: ..., render: function Building2}
+                          ^^^^^^^^^^^^^^^^^^
+    at stringify (<anonymous>) {
+  digest: '2151290917'
+}
+ ⨯ Error: Functions cannot be passed directly to Client Components unless you explicitly expose it by marking it with "use server". Or maybe you meant to call this function rather than return it.
+  {$$typeof: ..., render: function Users}
+                          ^^^^^^^^^^^^^^
+    at stringify (<anonymous>) {
+  digest: '1262544101'
+}
+ ⨯ Error: Functions cannot be passed directly to Client Components unless you explicitly expose it by marking it with "use server". Or maybe you meant to call this function rather than return it.
+  {$$typeof: ..., render: function UserCheck}
+                          ^^^^^^^^^^^^^^^^^^
+    at stringify (<anonymous>) {
+  digest: '1426887045'
+}
+ ⨯ Error: Functions cannot be passed directly to Client Components unless you explicitly expose it by marking it with "use server". Or maybe you meant to call this function rather than return it.
+  {$$typeof: ..., render: function LayoutDashboard}
+                          ^^^^^^^^^^^^^^^^^^^^^^^^
+    at stringify (<anonymous>) {
+  digest: '3823078245'
+}
+ GET /dashboard 200 in 1545ms
+ ✓ Compiled in 424ms
+ ✓ Compiled /dashboard in 68ms
+[DASHBOARD] role= super_admin
+[DASHBOARD] userId= 8e23d41d-acaa-48e2-b6e3-a8dbe9a9da68
+[DASHBOARD] companyId= null
+[DASHBOARD] user?.app_metadata= {"company_id":null,"is_active":true,"provider":"email","providers":["email"],"role":"super_admin"}
+[DASHBOARD] → chamando getSuperAdminDashboardData
+[DASHBOARD] getSuperAdminDashboardData OK
+Only plain objects can be passed to Client Components from Server Components. Classes or other objects with methods are not supported.
+  <... title=... value={1} icon={{$$typeof: ..., render: ...}} href=... color=... subtitle=...>
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Only plain objects can be passed to Client Components from Server Components. Classes or other objects with methods are not supported.
+  <... title=... value={5} icon={{$$typeof: ..., render: ...}} href=... color=... subtitle=...>
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Only plain objects can be passed to Client Components from Server Components. Classes or other objects with methods are not supported.
+  <... title=... value={3} icon={{$$typeof: ..., render: ...}} href=... color=... subtitle=...>
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Only plain objects can be passed to Client Components from Server Components. Classes or other objects with methods are not supported.
+  <... title=... value={1} icon={{$$typeof: ..., render: ...}} href=... color=... subtitle=...>
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ ⨯ Error: Functions cannot be passed directly to Client Components unless you explicitly expose it by marking it with "use server". Or maybe you meant to call this function rather than return it.
+  {$$typeof: ..., render: function Building2}
+                          ^^^^^^^^^^^^^^^^^^
+    at stringify (<anonymous>) {
+  digest: '2151290917'
+}
+ ⨯ Error: Functions cannot be passed directly to Client Components unless you explicitly expose it by marking it with "use server". Or maybe you meant to call this function rather than return it.
+  {$$typeof: ..., render: function Users}
+                          ^^^^^^^^^^^^^^
+    at stringify (<anonymous>) {
+  digest: '1262544101'
+}
+ ⨯ Error: Functions cannot be passed directly to Client Components unless you explicitly expose it by marking it with "use server". Or maybe you meant to call this function rather than return it.
+  {$$typeof: ..., render: function UserCheck}
+                          ^^^^^^^^^^^^^^^^^^
+    at stringify (<anonymous>) {
+  digest: '1426887045'
+}
+ ⨯ Error: Functions cannot be passed directly to Client Components unless you explicitly expose it by marking it with "use server". Or maybe you meant to call this function rather than return it.
+  {$$typeof: ..., render: function LayoutDashboard}
+                          ^^^^^^^^^^^^^^^^^^^^^^^^
+    at stringify (<anonymous>) {
+  digest: '3823078245'
+}
+ GET /dashboard 200 in 1171ms
+ ✓ Compiled in 158ms
+ ✓ Compiled in 207ms
+ ✓ Compiled /dashboard in 56ms
+[DASHBOARD] role= super_admin
+[DASHBOARD] userId= 8e23d41d-acaa-48e2-b6e3-a8dbe9a9da68
+[DASHBOARD] companyId= null
+[DASHBOARD] user?.app_metadata= {"company_id":null,"is_active":true,"provider":"email","providers":["email"],"role":"super_admin"}
+[DASHBOARD] → chamando getSuperAdminDashboardData
+[DASHBOARD] getSuperAdminDashboardData OK
+ ⨯ ReferenceError: Building2 is not defined
+    at DashboardPage (src\app\(app)\dashboard\page.tsx:99:18)
+   97 |             title="Empresas Ativas"
+   98 |             value={data.kpis.activeCompanies}
+>  99 |             icon={Building2}
+      |                  ^
+  100 |             href="/settings"
+  101 |             color="blue"
+  102 |             subtitle="plataforma toda" {
+  digest: '1397427071'
+}
+ GET /dashboard 200 in 263ms
+ ✓ Compiled in 153ms
+ ✓ Compiled /dashboard in 55ms
+[DASHBOARD] role= super_admin
+[DASHBOARD] userId= 8e23d41d-acaa-48e2-b6e3-a8dbe9a9da68
+[DASHBOARD] companyId= null
+[DASHBOARD] user?.app_metadata= {"company_id":null,"is_active":true,"provider":"email","providers":["email"],"role":"super_admin"}
+[DASHBOARD] → chamando getSuperAdminDashboardData
+[DASHBOARD] getSuperAdminDashboardData OK
+ ⨯ ReferenceError: Users is not defined
+    at DashboardPage (src\app\(app)\dashboard\page.tsx:107:18)
+  105 |             title="Usuários Ativos"
+  106 |             value={data.kpis.activeUsers}
+> 107 |             icon={Users}
+      |                  ^
+  108 |             href="/settings"
+  109 |             color="green"
+  110 |             subtitle="plataforma toda" {
+  digest: '3049982640'
+}
+ GET /dashboard 200 in 242ms
+ ✓ Compiled in 156ms
+ ✓ Compiled /dashboard in 47ms
+[DASHBOARD] role= super_admin
+[DASHBOARD] userId= 8e23d41d-acaa-48e2-b6e3-a8dbe9a9da68
+[DASHBOARD] companyId= null
+[DASHBOARD] user?.app_metadata= {"company_id":null,"is_active":true,"provider":"email","providers":["email"],"role":"super_admin"}
+[DASHBOARD] → chamando getSuperAdminDashboardData
+[DASHBOARD] getSuperAdminDashboardData OK
+ ⨯ ReferenceError: UserCheck is not defined
+    at DashboardPage (src\app\(app)\dashboard\page.tsx:115:18)
+  113 |             title="Leads Totais"
+  114 |             value={data.kpis.totalLeads}
+> 115 |             icon={UserCheck}
+      |                  ^
+  116 |             href="/leads"
+  117 |             color="purple"
+  118 |             subtitle="plataforma toda" {
+  digest: '1863458486'
+}
+ GET /dashboard 200 in 237ms
+ ✓ Compiled in 132ms
+ ✓ Compiled /dashboard in 49ms
+[DASHBOARD] role= super_admin
+[DASHBOARD] userId= 8e23d41d-acaa-48e2-b6e3-a8dbe9a9da68
+[DASHBOARD] companyId= null
+[DASHBOARD] user?.app_metadata= {"company_id":null,"is_active":true,"provider":"email","providers":["email"],"role":"super_admin"}
+[DASHBOARD] → chamando getSuperAdminDashboardData
+[DASHBOARD] getSuperAdminDashboardData OK
+ ⨯ ReferenceError: LayoutDashboard is not defined
+    at DashboardPage (src\app\(app)\dashboard\page.tsx:123:18)
+  121 |             title="Novas Empresas"
+  122 |             value={data.kpis.newCompaniesThisMonth}
+> 123 |             icon={LayoutDashboard}
+      |                  ^
+  124 |             href="/settings"
+  125 |             color="amber"
+  126 |             subtitle="este mês" {
+  digest: '2902559324'
+}
+ GET /dashboard 200 in 248ms
+ ✓ Compiled in 137ms
+ ✓ Compiled /dashboard in 52ms
+[DASHBOARD] role= super_admin
+[DASHBOARD] userId= 8e23d41d-acaa-48e2-b6e3-a8dbe9a9da68
+[DASHBOARD] companyId= null
+[DASHBOARD] user?.app_metadata= {"company_id":null,"is_active":true,"provider":"email","providers":["email"],"role":"super_admin"}
+[DASHBOARD] → chamando getSuperAdminDashboardData
+[DASHBOARD] getSuperAdminDashboardData OK
+ GET /dashboard 200 in 231ms
+ ✓ Compiled in 147ms
+ ✓ Compiled /dashboard in 52ms
+[DASHBOARD] role= super_admin
+[DASHBOARD] userId= 8e23d41d-acaa-48e2-b6e3-a8dbe9a9da68
+[DASHBOARD] companyId= null
+[DASHBOARD] user?.app_metadata= {"company_id":null,"is_active":true,"provider":"email","providers":["email"],"role":"super_admin"}
+[DASHBOARD] → chamando getSuperAdminDashboardData
+[DASHBOARD] getSuperAdminDashboardData OK
+ GET /dashboard 200 in 235ms
+ ✓ Compiled in 142ms
+ ✓ Compiled /dashboard in 49ms
+[DASHBOARD] role= super_admin
+[DASHBOARD] userId= 8e23d41d-acaa-48e2-b6e3-a8dbe9a9da68
+[DASHBOARD] companyId= null
+[DASHBOARD] user?.app_metadata= {"company_id":null,"is_active":true,"provider":"email","providers":["email"],"role":"super_admin"}
+[DASHBOARD] → chamando getSuperAdminDashboardData
+[DASHBOARD] getSuperAdminDashboardData OK
+ GET /dashboard 200 in 241ms
+ ✓ Compiled in 132ms
+ ✓ Compiled /dashboard in 49ms
+[DASHBOARD] role= super_admin
+[DASHBOARD] userId= 8e23d41d-acaa-48e2-b6e3-a8dbe9a9da68
+[DASHBOARD] companyId= null
+[DASHBOARD] user?.app_metadata= {"company_id":null,"is_active":true,"provider":"email","providers":["email"],"role":"super_admin"}
+[DASHBOARD] → chamando getSuperAdminDashboardData
+[DASHBOARD] getSuperAdminDashboardData OK
+ GET /dashboard 200 in 248ms
+ ✓ Compiled in 125ms
+ ✓ Compiled /dashboard in 47ms
+[DASHBOARD] role= super_admin
+[DASHBOARD] userId= 8e23d41d-acaa-48e2-b6e3-a8dbe9a9da68
+[DASHBOARD] companyId= null
+[DASHBOARD] user?.app_metadata= {"company_id":null,"is_active":true,"provider":"email","providers":["email"],"role":"super_admin"}
+[DASHBOARD] → chamando getSuperAdminDashboardData
+[DASHBOARD] getSuperAdminDashboardData OK
+ GET /dashboard 200 in 228ms
+ ✓ Compiled in 137ms
+ ✓ Compiled /dashboard in 50ms
+[DASHBOARD] role= super_admin
+[DASHBOARD] userId= 8e23d41d-acaa-48e2-b6e3-a8dbe9a9da68
+[DASHBOARD] companyId= null
+[DASHBOARD] user?.app_metadata= {"company_id":null,"is_active":true,"provider":"email","providers":["email"],"role":"super_admin"}
+[DASHBOARD] → chamando getSuperAdminDashboardData
+[DASHBOARD] getSuperAdminDashboardData OK
+ GET /dashboard 200 in 272ms
+ ✓ Compiled in 131ms
+ ✓ Compiled /dashboard in 51ms
+[DASHBOARD] role= super_admin
+[DASHBOARD] userId= 8e23d41d-acaa-48e2-b6e3-a8dbe9a9da68
+[DASHBOARD] companyId= null
+[DASHBOARD] user?.app_metadata= {"company_id":null,"is_active":true,"provider":"email","providers":["email"],"role":"super_admin"}
+[DASHBOARD] → chamando getSuperAdminDashboardData
+[DASHBOARD] getSuperAdminDashboardData OK
+ GET /dashboard 200 in 258ms
+ ✓ Compiled in 138ms
+ ✓ Compiled /dashboard in 47ms
+[DASHBOARD] role= super_admin
+[DASHBOARD] userId= 8e23d41d-acaa-48e2-b6e3-a8dbe9a9da68
+[DASHBOARD] companyId= null
+[DASHBOARD] user?.app_metadata= {"company_id":null,"is_active":true,"provider":"email","providers":["email"],"role":"super_admin"}
+[DASHBOARD] → chamando getSuperAdminDashboardData
+[DASHBOARD] getSuperAdminDashboardData OK
+ GET /dashboard 200 in 244ms
+ ⨯ [Error: ENOENT: no such file or directory, open 'C:\Users\kauan\Documents\Projeto LANDING PAGES\AutoCRM-KAPA\.next\server\app\page\app-build-manifest.json'] {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\kauan\\Documents\\Projeto LANDING PAGES\\AutoCRM-KAPA\\.next\\server\\app\\page\\app-build-manifest.json'
+}
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 985ms
+ ⨯ [Error: ENOENT: no such file or directory, open 'C:\Users\kauan\Documents\Projeto LANDING PAGES\AutoCRM-KAPA\.next\static\development\_buildManifest.js.tmp.xvgho26kly'] {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\kauan\\Documents\\Projeto LANDING PAGES\\AutoCRM-KAPA\\.next\\static\\development\\_buildManifest.js.tmp.xvgho26kly'
+}
+[Error: ENOENT: no such file or directory, open 'C:\Users\kauan\Documents\Projeto LANDING PAGES\AutoCRM-KAPA\.next\server\app\page\app-build-manifest.json'] {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\kauan\\Documents\\Projeto LANDING PAGES\\AutoCRM-KAPA\\.next\\server\\app\\page\\app-build-manifest.json'
+}
+ ⨯ [Error: ENOENT: no such file or directory, open 'C:\Users\kauan\Documents\Projeto LANDING PAGES\AutoCRM-KAPA\.next\static\development\_buildManifest.js.tmp.qwqhzk2nql'] {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\kauan\\Documents\\Projeto LANDING PAGES\\AutoCRM-KAPA\\.next\\static\\development\\_buildManifest.js.tmp.qwqhzk2nql'
+}
+[Error: ENOENT: no such file or directory, open 'C:\Users\kauan\Documents\Projeto LANDING PAGES\AutoCRM-KAPA\.next\static\development\_buildManifest.js.tmp.pg9s6lfzcya'] {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\kauan\\Documents\\Projeto LANDING PAGES\\AutoCRM-KAPA\\.next\\static\\development\\_buildManifest.js.tmp.pg9s6lfzcya'
+}
+ ✓ Compiled in 260ms
+ ✓ Compiled in 158ms
+ ✓ Compiled in 158ms
+ ✓ Compiled in 165ms
+ ✓ Compiled in 153ms
+ ✓ Compiled in 155ms
